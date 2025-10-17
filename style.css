@@ -1,0 +1,167 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  /* align-items: center; */
+  min-height: 100vh;
+  flex-direction: column;
+  background-color: #1E092E ;
+}
+
+.crossbar {
+    width: 100%;
+    height: 10px;
+    position: absolute;
+    top: 20%;
+    border-top: 3px solid #42403A;
+    border-bottom: 3px solid #53534C;   
+    /* border-bottom: 3px solid #604E4C; красный */
+    /* border-bottom: 3px solid #605641;  */
+    /* жёлтый */
+    /* #545947 залёный */
+
+    background-color: #4B4943;
+}
+
+.container {
+    display: flex;
+    /* justify-content: center; */
+    flex-direction: column;
+    /* align-items: center; */
+    position: absolute;
+    align-self: center;
+    top: 20%;
+
+}
+
+.wire-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.fastening {
+    width: 20px;
+    height: 25px;
+    background-color: #42403A;
+    /* position: absolute;
+    top: 19%; */
+    border-radius: 30%;
+}
+
+.wire {
+    width: 7px;
+    height: 30px;
+    background-color: #42403A;
+}
+
+.mounting {
+    width: 30px;
+    height: 35px;
+    clip-path: polygon(20% 0%, 80% 0%, 90% 100%, 10% 100%);
+    background-color: #42403A;
+}
+
+.traffic-box {
+    width: 100px;
+    height: 250px;
+    background-color: #42403A;
+    display: flex;
+    justify-content: space-evenly;
+    flex-direction: column;
+    align-items: center;
+}
+
+.color {
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+}
+
+.red {
+    
+    background-color: red;
+    opacity: 0.3;
+}
+
+.yellow {
+    background-color: yellow;
+    opacity: 0.3;
+}
+
+.green {
+    background-color: green;
+    opacity: 0.3;
+}
+
+.red.glowing {
+    opacity: 1;
+    box-shadow: 0px 0px 50px rgb(255, 28, 28);
+}
+
+
+.yellow.glowing {
+    opacity: 1;
+    box-shadow: 0px 0px 50px rgb(255, 213, 28);
+}
+
+.green.glowing {
+    opacity: 1;
+    box-shadow: 0px 0px 50px rgb(28, 255, 39);
+
+}
+
+
+
+.cap-left {
+    width: 40px;
+    height: 70px;
+  clip-path: polygon(
+     50% 50%,  
+     50% 100%, 
+     16% 86%,  
+     7% 74%,   
+     0 50%,    
+     13% 50%   
+    );
+    background-color: black;
+}
+
+.cap-right {
+    width: 40px;
+    height: 70px;
+    clip-path: polygon(
+     50% 50%,    
+     50% 100%,   
+     84% 86%,    
+     93% 74%,    
+     100% 50%,    
+     87% 50%     
+    );
+    background-color: black;
+}
+
+.left {
+    height: 250px;
+    justify-content: space-evenly;
+    flex-direction: column;
+    display: flex;
+    position: absolute;
+    left: -20%;
+    top: 16%;
+}
+
+.right {
+    height: 250px;
+    justify-content: space-evenly;
+    flex-direction: column;
+    display: flex;
+    position: absolute;
+    right: -20%;
+    top: 16%;
+}
